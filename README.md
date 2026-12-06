@@ -2,7 +2,6 @@
 
 A parameterized, single-clock First-In, First-Out (FIFO) buffer implemented in Verilog HDL. The project covers RTL design, self-checking simulation, waveform inspection, logic synthesis, mapped-netlist generation, and static timing analysis.
 
-**Author: VIVEK POTLURI**
 
 ## 1. Project overview
 
