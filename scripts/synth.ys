@@ -1,0 +1,20 @@
+read_verilog rtl/sync_fifo.v
+
+hierarchy -check -top sync_fifo
+
+proc
+opt
+check
+
+synth -top sync_fifo -noabc
+
+dfflibmap -liberty OpenSTA-bazel-attempt/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+abc -liberty OpenSTA-bazel-attempt/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+clean
+check
+
+tee -o build/synthesis_stat.txt stat -liberty OpenSTA-bazel-attempt/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+write_verilog -noattr -noexpr build/sync_fifo_netlist.v

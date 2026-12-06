@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Simulation outputs
+*.vcd
+*.vvp
+*.out
+
+# Build outputs
+build/
+
+# External tool installations
+OpenSTA/
+OpenSTA-bazel-attempt/
+
+# Temporary files
+*.log
+*.tmp
